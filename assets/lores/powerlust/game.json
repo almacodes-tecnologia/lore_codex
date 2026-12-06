@@ -2,13 +2,59 @@
   "id": "powerlust",
   "title": "Powerlust",
   "shortTitle": "Powerlust",
-  "developer": "Bartłomiej Grejpc",
-  "genre": "Action RPG / Dungeon Crawler",
-  "description": "",
-  "cover": "",
-  "chapters": [],
-  "characters": [],
-  "locations": [],
-  "factions": [],
-  "lore": []
+  "developer": "Bartlomiej Mamzer",
+  "genre": "Action RPG",
+  "description": "Una aventura de fantasía en la que el protagonista se ve envuelto en un conflicto entre humanos y orcos, mientras descubre el misterio de unas piedras capaces de provocar visiones y despertar una inquietante atracción por el poder.",
+  "cover": "cover.jpg",
+  "chapters": [
+    {
+      "id": "the_stone_and_hunger",
+      "title": "La piedra y el hambre",
+      "type": "historia_principal",
+      "description": "El aprendiz entra en contacto con una misteriosa piedra en la Universidad de Magia, experimenta una visión y despierta en territorio amenazado por los orcos. Tras ayudar a una aldeana y a Edward, conoce a Rolf, quien le encarga llevar noticias hasta Merriz.",
+      "file": "the_stone_and_hunger.json"
+    },
+    {
+      "id": "the_stones_and_preventive_war",
+      "title": "Las piedras y la guerra preventiva",
+      "type": "historia_principal",
+      "description": "Rolf envía al protagonista a Merriz para informar al comandante Alaric sobre la prisión orca. La conversación revela que las piedras son un fenómeno conocido y plantea la posibilidad de que el temor a su uso por parte de los humanos haya contribuido a desencadenar la invasión.",
+      "file": "the_stones_and_preventive_war.json"
+    },
+    {
+      "id": "the_hands_that_sustain_merriz",
+      "title": "Las manos que sostienen Merriz",
+      "type": "historia_principal",
+      "description": "Mientras los soldados de Merriz contienen a los orcos, Alaric pide al protagonista que ayude a los habitantes del asentamiento. Sus encargos abarcan la obtención de hierro, ingredientes para hechizos, unos dientes mágicos perdidos y hierbas medicinales.",
+      "file": "the_hands_that_sustain_merriz.json"
+    }
+  ],
+  "characters": [
+    "El aprendiz",
+    "Edward",
+    "Rolf",
+    "Comandante Alaric",
+    "Víctor",
+    "Orión",
+    "Wilbert",
+    "Ágata"
+  ],
+  "locations": [
+    "Universidad de Magia",
+    "Prisión de los orcos",
+    "Cementerio",
+    "Pueblo de Merriz",
+    "Cueva de extracción de hierro",
+    "Tumba cercana a Merriz",
+    "Casa de Wilbert"
+  ],
+  "factions": [
+    "Humanos",
+    "Orcos"
+  ],
+  "lore": [
+    "Las piedras misteriosas",
+    "La visión",
+    "La magia"
+  ]
 }
