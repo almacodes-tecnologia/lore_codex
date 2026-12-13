@@ -1,24 +1,34 @@
-
 {
   "id": "neverwinter",
   "title": "Neverwinter",
   "shortTitle": "Neverwinter",
   "developer": "Cryptic Studios",
   "genre": "MMORPG",
-
-  "description": "Las aventuras del protagonista en la ciudad de Neverwinter y sus alrededores, descubriendo progresivamente las amenazas, personajes e historias que dan forma a los Reinos Olvidados.",
-
+  "description": "Las aventuras del protagonista en la ciudad de Neverwinter y sus alrededores, descubriendo progresivamente las amenazas, personajes e historias que dan forma a los Reinos Olvidados. Desde el ataque de Valindra Shadowmantle hasta las conspiraciones de los Magos Rojos y el Culto del Dragón, el aventurero deberá ganarse un lugar entre los defensores de la ciudad.",
   "cover": "cover.jpg",
-
   "chapters": [
-    {
-      "id": "original_campaign",
-      "title": "Neverwinter",
-      "description": "El aventurero llega a Neverwinter durante un ataque de Valindra Shadowmantle y su horda de muertos vivientes. Tras ayudar a la guardia, proteger al mago Makos y derrotar a un Heraldo, alcanza el Enclave del Protector y conoce al sargento Knox. Allí recibe una nueva oportunidad: hacerse cargo de un antiguo taller de artesanos y devolverle su antiguo esplendor.",
-      "file": "original_campaign.json"
-    }
+{
+  "id": "el_ataque_de_valindra",
+  "title": "El ataque de Valindra",
+  "type": "historia_principal",
+  "description": "El protagonista llega a Neverwinter durante el ataque de Valindra Shadowmantle y su ejército de muertos vivientes. Tras combatir junto a los defensores de la ciudad, proteger al mago Makos y derrotar a uno de los Heraldos de la nigromante, consigue alcanzar el Enclave del Protector y ponerse a salvo.",
+  "file": "el_ataque_de_valindra.json"
+},
+{
+  "id": "una_nueva_oportunidad",
+  "title": "Una nueva oportunidad",
+  "type": "historia_secundaria",
+  "description": "Después de llegar al Enclave del Protector, el protagonista conoce al sargento Knox y recibe la oportunidad de hacerse cargo de un antiguo taller de artesanos situado junto al mercado Seven Suns. Con la ayuda de Clement Montworth, comienza a recuperar el negocio y a organizar a sus trabajadores para devolverle su antigua prosperidad.",
+  "file": "una_nueva_oportunidad.json"
+},
+{
+  "id": "los_secretos_de_neverdeath",
+  "title": "Los secretos de Neverdeath",
+  "type": "historia_principal",
+  "description": "El protagonista investiga las actividades de los Magos Rojos en el cementerio de Neverdeath, rescata a los seguidores de Kelemvor capturados y frena los rituales nigrománticos de Valindra. Al mismo tiempo, descubre la presencia del Culto del Dragón y la búsqueda de Azharzel, un antiguo dragón azul sellado en la Tumba del Reloj. Aunque consigue frustrar los planes en el cementerio, Valindra escapa con el dragón y el Rite of the Dracolich.",
+  "file": "los_secretos_de_neverdeath.json"
+}
   ],
-
   "characters": [],
   "locations": [],
   "factions": [],
