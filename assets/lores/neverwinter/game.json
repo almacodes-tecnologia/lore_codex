@@ -27,6 +27,20 @@
   "type": "historia_principal",
   "description": "El protagonista investiga las actividades de los Magos Rojos en el cementerio de Neverdeath, rescata a los seguidores de Kelemvor capturados y frena los rituales nigrománticos de Valindra. Al mismo tiempo, descubre la presencia del Culto del Dragón y la búsqueda de Azharzel, un antiguo dragón azul sellado en la Tumba del Reloj. Aunque consigue frustrar los planes en el cementerio, Valindra escapa con el dragón y el Rite of the Dracolich.",
   "file": "los_secretos_de_neverdeath.json"
+},
+{
+  "id": "los_proscritos_de_vellosk",
+  "title": "Los proscritos de Vellosk",
+  "type": "historia_principal",
+  "description": "El sargento Knox envía al protagonista a Vellosk para ayudar a los Proscritos, una facción de los Uthgardt que intenta liberar a su tribu del dominio de los Netherese. Allí conoce a Thalos Oathbreaker y al chamán Kyrn Whitesky, y descubre cómo la influencia de Shar ha corrompido las antiguas tradiciones de los Lobos Grises. Sus acciones permiten honrar a los caídos, aliviar las penurias de los exiliados y recuperar parte del legado espiritual de la tribu.",
+  "file": "los_proscritos_de_vellosk.json"
+},
+{
+  "id": "la_caida_de_los_lobos_grises",
+  "title": "La caída de los Lobos Grises",
+  "type": "historia_principal",
+  "description": "Guiado por Kyrn Whitesky y los espíritus de los Uthgardt, el protagonista descubre los planes de los Netherese para someter definitivamente a los Lobos Grises. Con la ayuda de Dying Howl y Hadrik Longtooth, reúne pruebas de la conspiración, destruye los centros de poder de Shar y acaba con los líderes que entregaron a su pueblo al Príncipe de las Sombras. La muerte de Ethraniev Marrowslake pone fin al dominio de los Netherese sobre la tribu y permite a los Proscritos aspirar a una nueva etapa de libertad.",
+  "file": "la_caida_de_los_lobos_grises.json"
 }
   ],
   "characters": [],
